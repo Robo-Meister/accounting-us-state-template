@@ -1,0 +1,22 @@
+{
+  "packageName": "accounting-us-state-{{state_code_lower}}",
+  "displayName": "U.S. {{state_name}} Accounting",
+  "version": "0.1.0",
+  "scope": "state",
+  "countryCode": "US",
+  "stateCode": "{{STATE_CODE}}",
+  "description": "{{state_name}} state overlay for U.S. bookkeeping and compliance workflows.",
+  "dependsOn": [
+    "accounting-us-base",
+    "accounting-us-federal"
+  ],
+  "maturity": "mvp",
+  "templateReference": true,
+  "exports": {
+    "metadata": "metadata.json",
+    "checklist": "checklist.json",
+    "reminders": "reminders-tasks.json",
+    "notes": "notes.md",
+    "todo": "TODO.md"
+  }
+}

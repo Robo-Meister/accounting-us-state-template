@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "stateCode": "{{STATE_CODE}}",
+  "reminders": [
+    {
+      "id": "state_periodic_obligation_check",
+      "label": "State periodic obligation check",
+      "trigger": "monthly",
+      "ownerRole": "compliance_ops",
+      "required": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "state_checklist_review",
+      "label": "Review state checklist completion",
+      "trigger": "period_close",
+      "ownerRole": "controller",
+      "required": true
+    }
+  ]
+}

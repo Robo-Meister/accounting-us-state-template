@@ -1,0 +1,26 @@
+{
+  "jurisdiction": {
+    "countryCode": "US",
+    "stateCode": "{{STATE_CODE}}",
+    "jurisdictionLevel": "state"
+  },
+  "summary": "{{state_name}} state package baseline metadata.",
+  "applicability": {
+    "entityTypes": ["llc_single_member", "llc_multi_member", "corporation"],
+    "accountingMethods": ["cash", "accrual"]
+  },
+  "resolverMatchKeys": {
+    "countryCode": "US",
+    "jurisdictionLevel": "state",
+    "stateCode": "{{STATE_CODE}}"
+  },
+  "capabilities": [
+    "state_registration_profile",
+    "state_checklist_visibility",
+    "state_reminder_schedule"
+  ],
+  "limitations": [
+    "State filing automation may be partial in MVP.",
+    "Operator review may be required for edge cases."
+  ]
+}

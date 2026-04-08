@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "stateCode": "{{STATE_CODE}}",
+  "items": [
+    {
+      "id": "state_registration_profile_confirmed",
+      "title": "Confirm state registration profile",
+      "required": true,
+      "ownerRole": "finance_ops"
+    },
+    {
+      "id": "state_filing_evidence_collected",
+      "title": "Collect state filing evidence",
+      "required": true,
+      "ownerRole": "controller"
+    },
+    {
+      "id": "state_obligation_review",
+      "title": "Review state obligation changes",
+      "required": false,
+      "ownerRole": "compliance_ops"
+    }
+  ]
+}
